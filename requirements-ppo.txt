@@ -1,0 +1,4 @@
+-r requirements.txt
+stable-baselines3==2.9.2
+torch==2.16.0
+sb3-contrib==2.9.2

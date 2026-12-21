@@ -1,0 +1,36 @@
+# Local game files and training results
+/roms/*
+!/roms/.gitkeep
+/states/*
+!/states/.gitkeep
+/runs/
+
+# ROMs, BIOS files, and game saves anywhere in the project
+*.[gG][bB]
+*.[gG][bB][cCaA]
+*.[sS][aA][vV]
+*.srm
+*.state*
+*.ss[0-9]*
+*bios*.bin
+
+# Local development environment
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Local training artifacts outside runs/
+*.ram
+model.zip
+model.npy
+*.pt
+*.pth
+*.ckpt
+/tensorboard/
+/checkpoints/

@@ -1,0 +1,4 @@
+pyboy==2.9.1
+PySDL2==0.9.17
+gymnasium==1.4.0
+numpy>=1.24
